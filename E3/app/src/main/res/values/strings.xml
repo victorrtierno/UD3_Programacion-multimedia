@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">E3 Vídeo</string>
+    <string name="estado">Estado: %1$s</string>
+    <string name="error">Error: %1$s</string>
+    <string name="anterior">Anterior</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="titulo_local">Vídeo local</string>
+    <string name="titulo_red">Vídeo en red</string>
+    <string name="sin_preparar">Sin preparar</string>
+    <string name="cargando">Cargando…</string>
+    <string name="listo">Listo</string>
+    <string name="terminado">Terminado</string>
+    <string name="error_red">no hay conexión a Internet. Revisa la red y pulsa Reintentar</string>
+    <string name="error_servidor">el servidor no ha devuelto el vídeo</string>
+    <string name="error_no_encontrado">no se encuentra el archivo de vídeo</string>
+    <string name="error_formato">el vídeo está dañado o su formato no es compatible</string>
+    <string name="error_otro">no se puede reproducir el vídeo (%1$s)</string>
+</resources>
